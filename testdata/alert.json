@@ -1,0 +1,14 @@
+{
+  "status": "firing",
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "KubePodCrashLooping",
+        "namespace": "default",
+        "pod": "loud-748bdbc777-d2gmz"
+      },
+      "annotations": {}
+    }
+  ]
+}
